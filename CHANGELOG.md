@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.42.1 (2026-07-16)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Bug Fixes
+* fix(web): honor X-Forwarded-Proto in uvicorn so request.url is https behind a reverse proxy by @prabhatlepton in https://github.com/dograh-hq/dograh/pull/515
+
+
+**Full Changelog**: https://github.com/dograh-hq/dograh/compare/dograh-v1.42.0...dograh-v1.42.1
+
 ## 1.42.0 (2026-07-15)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
